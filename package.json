@@ -1,0 +1,21 @@
+{
+  "name": "devops-pipleines",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abdulmajida/Devops-pipleines.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abdulmajida/Devops-pipleines/issues"
+  },
+  "homepage": "https://github.com/abdulmajida/Devops-pipleines#readme",
+  "description": ""
+}
